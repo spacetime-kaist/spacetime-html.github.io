@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<nav>
+    <a href="index.html">Home</a>
+    <a href="people.html">People</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="projects.html">Projects</a>
+    <a href="events.html">Events</a>
+</nav>
+<head>
+  <meta charset="UTF-8" />
+  <title>Spacetime Intelligence Lab</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+    header, section { padding: 60px 20px; }
+    .container { max-width: 1100px; margin: 0 auto; }
+
+    h1, h2, h3 { margin-top: 0; }
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; margin-bottom: 15px; }
+    h3 { font-size: 1.25rem; }
+
+    /* Hero */
+    .hero { background: linear-gradient(to bottom, #f9fafb, #fff); display: flex; flex-wrap: wrap; align-items: center; gap: 40px; }
+    .hero img { max-width: 100%; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+
+    .buttons a { display: inline-block; margin-right: 12px; padding: 10px 18px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 0.9rem; }
+    .buttons .primary { background: #2563eb; color: #fff; }
+    .buttons .secondary { border: 1px solid #ccc; color: #333; }
+
+    /* Research grid */
+    .grid { display: grid; gap: 20px; }
+    .grid-4 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .card { background: #f9fafb; border: 1px solid #eee; padding: 20px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+    .card:hover { box-shadow: 0 4px 10px rgba(0,0,0,0.08); }
+
+    /* Events */
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+    figure { border-radius: 12px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,0.1); margin: 0; }
+    figcaption { padding: 15px; background: #fff; }
+
+    /* Contact form */
+    form { display: grid; gap: 12px; }
+    input, textarea { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px; }
+    button { padding: 10px 16px; background: #2563eb; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+    button:hover { background: #1e4ed8; }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Spacetime Intelligence Lab</h1>
+      <h2>Department of Civil and Environmental Engineering, KAIST</h2>
+      <p>The research focus at Spacetime Intelligence Lab is spacetime Artificial Intelligence, and its implication in the urban context. Our scope ranges from traffic forecasting with GNN models to autonomous driver workload assessment to urban air mobility feasibility studies.</p>
+      <div class="buttons">
+        <a href="#work" class="primary">Explore Work</a>
+        <a href="#contact" class="secondary">Contact Us</a>
+      </div>
+    </div>
+    <div class="container">
+      <img src="main.jpg" alt="Main visual" />
+    </div>
+  </section>
+
+  <!-- Research -->
+  <section>
+    <div class="container">
+      <h2>Research</h2>
+      <p>Core subsystems and representative research projects from the lab.</p>
+      <div class="grid grid-4">
+        <div class="card"><h3>Urban Region Representation Learning</h3><p>Heterogeneity of diverse urban datasets by HUGAT.</p></div>
+        <div class="card"><h3>Urban Air Mobility</h3><p>UAM demand forecasting using existing helipads.</p></div>
+        <div class="card"><h3>Maritime Transportation</h3><p>Deep learning-based vessel trajectory prediction using AIS-ACNet.</p></div>
+        <div class="card"><h3>Traffic Forecasting</h3><p>Technical enabler of adaptive traffic management.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section id="work">
+    <div class="container">
+      <h2>Events</h2>
+      <div class="grid grid-3">
+        <figure>
+          <div style="height:150px; background:#e5e7eb; display:flex; align-items:center; justify-content:center;">[Project A]</div>
+          <figcaption>
+            <h3>Moon Habitat Shell</h3>
+            <p>Adaptive lattice shells fabricated by autonomous agents.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div style="height:150px; background:#e5e7eb; display:flex; align-items:center; justify-content:center;">[Project B]</div>
+          <figcaption>
+            <h3>Urban Thermal Atlas</h3>
+            <p>City-scale heat mapping and mitigation strategies.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <div style="height:150px; background:#e5e7eb; display:flex; align-items:center; justify-content:center;">[Project C]</div>
+          <figcaption>
+            <h3>Robotic Bridge Formwork</h3>
+            <p>On-site adaptive formwork for constrained geometries.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" style="background:#f9fafb;">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <p>For collaborations and inquiries, send an email or use the form below.</p>
+      <form>
+        <input type="email" placeholder="Your email" />
+        <input type="text" placeholder="Subject" />
+        <textarea rows="4" placeholder="Message"></textarea>
+        <div><button type="submit">Send</button></div>
+      </form>
+    </div>
+  </section>
+
+</body>
+</html>
